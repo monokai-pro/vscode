@@ -1,5 +1,14 @@
 # Monokai Pro for Visual Studio Code Changelog
 
+## 2.0.17 (26-11-11)
+
+- [new] mysql icon
+- [new] sparksql icon
+- [new] postgresql icon
+- [new] flinksql icon
+- [new] hive icon
+- [fix] various language id fixes
+
 ## 2.0.16 (26-10-03)
 
 - [fix] tab colors in modern UI
