@@ -1,5 +1,11 @@
 # Monokai Pro for Visual Studio Code Changelog
 
+## 2.0.18 (26-12-03)
+
+- [new] colors for ai chat, agents window and mcp
+- [new] confetti colors
+- [fix] postgresql and sparksql icons for .sql files
+
 ## 2.0.17 (26-11-11)
 
 - [new] mysql icon
